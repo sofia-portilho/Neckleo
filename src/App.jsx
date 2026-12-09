@@ -1,5 +1,5 @@
 import Header from "./components/Header";
-import Cabecalho from "./components/Cabecalho";
+import Cabecalho from "./components/cabecalho";
 import Sobre from "./components/Sobre";
 import Marcas from "./components/Marcas";
 import Produtos from "./components/Produtos";
